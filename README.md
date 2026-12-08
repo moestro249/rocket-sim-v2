@@ -16,7 +16,7 @@
 ## Запуск в Windows PowerShell
 
 ```powershell
-cd C:\dev\rocket-sim
+cd C:\dev\rocket-sim-v2
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
@@ -25,6 +25,7 @@ python -m pytest -v
 ```
 
 Если PowerShell запрещает активацию окружения, можно запускать Python напрямую:
+
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe run_demo.py
@@ -47,24 +48,27 @@ python -m pytest -v
 
 Уравнение движения по вертикали:
 
-\[
+$$
 m\frac{dv}{dt}=T-mg+F_D
-\]
+$$
 
-Здесь F_D — знаковая сила сопротивления, направленная противоположно скорости:
-\[
+Здесь $F_D$ — знаковая сила сопротивления, направленная противоположно скорости:
+
+$$
 F_D=-\frac{1}{2}\rho(h)C_D A v|v|
-\]
+$$
 
 Изменение массы во время работы двигателя:
-\[
+
+$$
 \frac{dm}{dt}=-\frac{T}{I_{sp}g_0}
-\]
+$$
 
 Плотность атмосферы приближённо описывается:
-\[
+
+$$
 \rho(h)=\rho_0 e^{-h/H}
-\]
+$$
 
 Высота обновляется кинематическим соотношением на каждом малом шаге времени. Это простая учебная численная модель, а не сертифицированный расчёт реального летательного аппарата.
 
