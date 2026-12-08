@@ -1,0 +1,9 @@
+﻿Parameter;Value;Unit
+Dry mass;500.0;kg
+Fuel mass;1500.0;kg
+Initial mass;2000.0;kg
+Diameter;1.2;m
+Drag coefficient;0.4;-
+Cross-sectional area;1.1309733552923256;m²
+Engine thrust;60000.0;N
+Specific impulse;300.0;s

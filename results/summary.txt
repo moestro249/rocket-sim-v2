@@ -1,0 +1,10 @@
+ROCKET SIMULATION RESULTS
+=========================
+Burnout time:       73.55 s
+Burnout height:     57356.38 m
+Burnout velocity:   2391.96 m/s
+Apogee:             345948.89 m
+Time to apogee:     316.13 s
+Fuel consumed:      1500.00 kg
+Maximum speed:      2391.96 m/s
+Maximum accel.:     10.85 g
